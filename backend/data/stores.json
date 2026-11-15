@@ -2329,5 +2329,12 @@
     "name": "TUNJUNGAN BLORA",
     "aplikasi_id": 1,
     "koordinat": ""
+  },
+  {
+    "id": 348,
+    "kode": "LB00348",
+    "name": "GROGOL KEDIRI",
+    "aplikasi_id": 1,
+    "koordinat": ""
   }
 ]
